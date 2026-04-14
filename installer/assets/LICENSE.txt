@@ -1,0 +1,46 @@
+MEDIRESERVE PRO — SOFTWARE LICENSE AGREEMENT
+=============================================
+
+Copyright © 2024 MediReserve. All rights reserved.
+
+PLEASE READ THIS LICENSE AGREEMENT CAREFULLY BEFORE INSTALLING OR USING
+MEDIRESERVE PRO ("THE SOFTWARE").
+
+1. GRANT OF LICENSE
+   MediReserve grants you a non-exclusive, non-transferable license to install
+   and use MediReserve Pro on computers within your clinic or medical practice,
+   subject to the terms of this agreement.
+
+2. RESTRICTIONS
+   You may not:
+   (a) Copy, modify, or distribute the Software without written permission.
+   (b) Reverse-engineer, decompile, or disassemble the Software.
+   (c) Rent, lease, or lend the Software to third parties.
+   (d) Remove any proprietary notices or labels.
+
+3. DATA & PRIVACY
+   Patient data entered into MediReserve Pro is stored locally on your machine
+   and/or in your configured Supabase database. MediReserve does not collect
+   or transmit patient data to any third-party servers.
+
+4. AI SERVICES
+   This software uses the Anthropic API to power its AI features. Your use of
+   the AI functionality is subject to Anthropic's terms of service at
+   https://www.anthropic.com/legal/terms. You are responsible for obtaining
+   and securing your own Anthropic API key.
+
+5. DISCLAIMER OF WARRANTIES
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. MEDIRESERVE
+   EXPRESSLY DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+   LIMITED TO MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL MEDIRESERVE BE LIABLE FOR ANY INDIRECT, INCIDENTAL, OR
+   CONSEQUENTIAL DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
+
+7. SUPPORT
+   For technical support, contact: support@medireserve.pk
+   Documentation: https://docs.medireserve.pk
+
+By installing MediReserve Pro, you agree to be bound by the terms of this
+license agreement.

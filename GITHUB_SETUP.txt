@@ -1,0 +1,123 @@
+============================================================
+  HOW TO GET YOUR MediReserve Pro Setup.exe
+  Using GitHub Actions — FREE, no Windows PC needed
+  Total time: ~5 minutes setup + 10 minutes build
+============================================================
+
+GitHub Actions runs a real Windows Server in the cloud,
+builds your Setup.exe, and makes it available to download.
+It is completely free for public repositories.
+
+------------------------------------------------------------
+STEP 1 — Create a free GitHub account (if you don't have one)
+------------------------------------------------------------
+  Go to: https://github.com
+  Click "Sign up" — it is free.
+
+
+------------------------------------------------------------
+STEP 2 — Create a new repository
+------------------------------------------------------------
+  1. Click the "+" icon (top right) → "New repository"
+  2. Repository name: medireserve-pro
+  3. Set to: Public  (required for free Actions minutes)
+  4. Click "Create repository"
+
+
+------------------------------------------------------------
+STEP 3 — Upload the source files
+------------------------------------------------------------
+  Option A — GitHub web interface (easiest):
+    1. In your new repository, click "uploading an existing file"
+    2. Drag and drop ALL files and folders from this zip
+       (the entire medireserve_github/ folder contents)
+    3. Scroll down, click "Commit changes"
+
+  Option B — Git command line:
+    git init
+    git remote add origin https://github.com/YOUR_USERNAME/medireserve-pro.git
+    git add .
+    git commit -m "Initial commit"
+    git push -u origin main
+
+
+------------------------------------------------------------
+STEP 4 — Trigger the build
+------------------------------------------------------------
+  The build starts AUTOMATICALLY when you push/upload files.
+
+  To trigger manually:
+    1. Go to your repository on GitHub
+    2. Click the "Actions" tab
+    3. Click "Build Windows Installer" (left sidebar)
+    4. Click "Run workflow" (right side, green button)
+    5. Click the green "Run workflow" button in the popup
+
+
+------------------------------------------------------------
+STEP 5 — Download your Setup.exe
+------------------------------------------------------------
+  Wait about 8-12 minutes for the build to finish.
+  A green checkmark means success.
+
+  TO DOWNLOAD:
+    1. Click on the completed workflow run
+    2. Scroll down to "Artifacts"
+    3. Click "MediReserve-Pro-Windows-Installer"
+    4. A zip downloads containing:
+         MediReserve_Pro_v2.0.0_Setup.exe
+
+  ALSO AVAILABLE AS A RELEASE:
+    1. Go to repository → "Releases" (right sidebar)
+    2. Find the latest release
+    3. Click the .exe file to download directly
+
+  The .exe is a real Windows installer — double-click to install.
+
+
+------------------------------------------------------------
+STEP 6 — Install on any Windows PC
+------------------------------------------------------------
+  1. Copy MediReserve_Pro_v2.0.0_Setup.exe to the clinic PC
+  2. Double-click it
+  3. Click through the installation wizard
+  4. On first launch, enter your Anthropic API key
+     (get it free at https://console.anthropic.com)
+  5. Log in:
+       Email:    admin@medireserve.pk
+       Password: Admin1234
+
+
+------------------------------------------------------------
+EVERY TIME YOU UPDATE THE SOFTWARE
+------------------------------------------------------------
+  Just push changes to your repository.
+  GitHub Actions automatically rebuilds the Setup.exe.
+  Download the new version from the Releases page.
+
+
+------------------------------------------------------------
+TROUBLESHOOTING
+------------------------------------------------------------
+  Build shows red X (failed):
+    → Click the failed run → click the failed step
+    → Read the error message
+    → Most common: missing import in requirements_desktop.txt
+
+  Can't find the download:
+    → Go to Actions tab → click the latest run
+    → Scroll to the bottom → "Artifacts" section
+    → Click the artifact name to download
+
+  SmartScreen warning on the .exe:
+    → Click "More info" → "Run anyway"
+    → This appears because the .exe isn't code-signed yet
+    → To remove it: buy a code-signing certificate (~$100/yr)
+
+  Setup.exe won't install:
+    → Right-click → "Run as administrator"
+
+============================================================
+  MediReserve Pro v2.0
+  support@medireserve.pk
+============================================================

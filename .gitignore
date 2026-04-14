@@ -1,0 +1,30 @@
+# Build outputs — never commit these
+src/dist/
+src/build/
+dist/
+build/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# Secrets — NEVER commit
+src/.streamlit/secrets.toml
+!src/.streamlit/secrets.toml.example
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
